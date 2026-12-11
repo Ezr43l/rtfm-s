@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.10
+
+- Primera versión pública desde la 0.4.13; mismo código que la 0.16.9. La release pública de la 0.16.9 se publicó antes de adjuntar sus ficheros y, al ser inmutable, ya no los admitía ni dejaba reutilizar su etiqueta. La 0.16.10 se publica como borrador, recibe la plantilla, el archivo de fuentes y sus sumas, y solo entonces se hace pública.
+
 ## 0.16.9
 
 - `THIRD_PARTY_NOTICES.md` describe la imagen real: Git 2.54.1 con su receta exacta de Alpine, versión de RTFM según `VERSION` y, en cada release pública, el archivo de fuentes de los paquetes con licencias recíprocas de la imagen `linux/amd64`. Ya no promete SBOM de ARM64.
