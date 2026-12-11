@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">RTFM</title><desc id="desc">Documentación técnica autohospedada, con Material cifrado, Cerebro y réplica entre nodos</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#2dd4bf" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="28" fill="#141518"/><rect width="1280" height="320" rx="28" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="27" fill="none" stroke="#2a2d33" stroke-width="2"/>
+  <g transform="translate(70 48) scale(3.5)">
+    <rect x="1" y="1" width="62" height="62" rx="15" fill="#1b1d21" stroke="#2a2d33" stroke-width="1.5"/>
+    <rect x="16" y="13" width="32" height="39" rx="4" fill="none" stroke="#edeff2" stroke-width="4"/>
+    <path d="M22.5 27h10M22.5 34h14M22.5 41h8" fill="none" stroke="#edeff2" stroke-opacity=".5" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M37 8h9v24l-4.5-4.2L37 32Z" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+  <text x="350" y="135" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="72" font-weight="800" letter-spacing="5" fill="#edeff2">RTFM</text>
+  <text x="354" y="188" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="23" font-weight="700" letter-spacing="2" fill="#2dd4bf">DOCUMENTACIÓN · MATERIAL · CEREBRO · RÉPLICA</text>
+  <text x="354" y="234" font-family="Inter,Segoe UI,sans-serif" font-size="23" fill="#9ba1ab">Conocimiento operativo, versionado y disponible cuando importa.</text>
+  <path d="M354 259h690" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round"/><circle cx="1067" cy="259" r="8" fill="#2dd4bf"/>
+</svg>

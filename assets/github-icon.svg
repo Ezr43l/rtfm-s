@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">RTFM</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#141518" stroke="#2a2d33" stroke-width="1.5"/>
+  <rect x="16" y="13" width="32" height="39" rx="4" fill="none" stroke="#edeff2" stroke-width="4"/>
+  <path d="M22.5 27h10M22.5 34h14M22.5 41h8" fill="none" stroke="#edeff2" stroke-opacity=".5" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M37 8h9v24l-4.5-4.2L37 32Z" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="1" stroke-linejoin="round"/>
+</svg>
